@@ -1,4 +1,4 @@
-TRICEPS EMG SIGNAL PROCESSING FOR VR BASKETBALL THROWING
+Real-Time Electromyography Signal Processing for Forearms and Triceps Muscle-Controlled Virtual-Reality Football Game
 ========================================================
 
 Overview
