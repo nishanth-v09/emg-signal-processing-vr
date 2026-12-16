@@ -1,4 +1,4 @@
-Real-Time Electromyography Signal Processing for Forearms and Triceps Muscle-Controlled Virtual-Reality Basketball Throwing
+Real-Time Electromyography Signal Processing for Forearms and Triceps Muscle-Controlled Virtual-Reality Basketball Throwing Simulation
 ========================================================
 
 Overview
